@@ -18,3 +18,4 @@ issuer = "ra2GJJHk2Zb2TpryFC5N2VXdrJRJS6PVuU"
 display_decimals = 2
 description = "XCELERATE Protocol Native Token"
 network = "mainnet"
+icon = "https://xcelerateprotocol.github.io/logo.png"
