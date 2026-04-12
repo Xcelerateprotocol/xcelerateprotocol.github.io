@@ -9,12 +9,12 @@ name = "XCELERATE Protocol"
 website = "https://www.xcelerateprotocol.com"
 
 [[ACCOUNTS]]
-address = "ra2GJJI1k2Zb2TpryfC5N2VXdrJRJS6PvuU"
+address = "ra2GJJHk2Zb2TpryFC5N2VXdrJRJS6PVuU"
 description = "Issuer Account for XCL Token"
 
 [[CURRENCIES]]
 code = "XCL"
-issuer = "ra2GJJI1k2Zb2TpryfC5N2VXdrJRJS6PvuU"
+issuer = "ra2GJJHk2Zb2TpryFC5N2VXdrJRJS6PVuU"
 display_decimals = 2
 description = "XCELERATE Protocol Native Token"
 network = "mainnet"
