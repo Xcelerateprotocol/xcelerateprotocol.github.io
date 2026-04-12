@@ -1,19 +1,20 @@
-[[AUTHORS]]
+[METADATA]
+modified = 2026-04-12T00:00:00Z
+org_name = "XCELERATE Protocol"
+org_url = "https://www.xcelerateprotocol.com"
+org_description = "Frontline Gear Prime | XCL Protocol"
+
+[[PRINCIPALS]]
 name = "XCELERATE Protocol"
 website = "https://www.xcelerateprotocol.com"
 
 [[ACCOUNTS]]
-address = "ra2GJJHk2Zb2TpryFC5N2VXdrJRJS6PVuU"
+address = "ra2GJJI1k2Zb2TpryfC5N2VXdrJRJS6PvuU"
 description = "Issuer Account for XCL Token"
 
 [[CURRENCIES]]
 code = "XCL"
-issuer = "ra2GJJHk2Zb2TpryFC5N2VXdrJRJS6PVuU"
-display_precision = 2
+issuer = "ra2GJJI1k2Zb2TpryfC5N2VXdrJRJS6PvuU"
+display_decimals = 2
 description = "XCELERATE Protocol Native Token"
 network = "mainnet"
-
-[METADATA]
-org_name = "XCELERATE Protocol"
-org_url = "https://www.xcelerateprotocol.com"
-org_description = "Frontline Gear Prime | XCL Protocol"
